@@ -1,10 +1,7 @@
 use crate::{
-    bindings::{BoxDesc, FACE_CONSTS_FACE_COUNT, MODEL_QUAD_VERTICES, ModelPart, cc_uint16},
+    bindings::{BoxDesc, ModelPart, cc_uint16},
     std_types::c_float,
 };
-
-#[allow(clippy::unnecessary_cast)]
-pub const MODEL_BOX_VERTICES: u32 = FACE_CONSTS_FACE_COUNT as u32 * MODEL_QUAD_VERTICES as u32;
 
 #[macro_export]
 macro_rules! BoxDesc_Dim {
