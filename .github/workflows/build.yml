@@ -19,7 +19,7 @@ jobs:
     # job already validated nix against this commit minutes earlier, and the
     # nix output isn't attached to the release.
     if: ${{ github.event_name != 'workflow_dispatch' }}
-    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@6388127ba94a35d69b1efc20d18291ffa7ccc373 # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@8a26e916cf0843dae69ef0e14e1ef501d2919742 # main
 
   windows:
     name: Build Windows ${{ matrix.config.arch }}
