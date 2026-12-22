@@ -36,7 +36,7 @@ jobs:
           echo "version-metadata=$version_metadata" | tee -a "$GITHUB_OUTPUT"
 
   release:
-    uses: SpiralP/github-reusable-workflows/.github/workflows/release.yml@68e59c203be3457fb95eb2cb97b7a816fefb200a # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/release.yml@09f65dbf8d1defb78279e3b177a7e45814ee9fac # main
     needs: get-version-metadata
     if: "${{ needs.get-version-metadata.outputs.version-metadata }}"
     permissions: {} # none, since we use a custom app
@@ -81,6 +81,6 @@ jobs:
       cancel-in-progress: false
     steps:
       - id: deploy
-        uses: SpiralP/github-reusable-workflows/.github/actions/deploy-pages-from-run@68e59c203be3457fb95eb2cb97b7a816fefb200a # main
+        uses: SpiralP/github-reusable-workflows/.github/actions/deploy-pages-from-run@09f65dbf8d1defb78279e3b177a7e45814ee9fac # main
         with:
           run-id: ${{ needs.release.outputs.dispatched-run-id }}
